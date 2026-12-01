@@ -2123,13 +2123,12 @@
         "arm64"
       ],
       "icon": "./assets/catalog-icons/3d047d65c5ff56893fb85d.png",
-      "thumbnail": "./assets/catalog-icons/f6b9c3f4c0b722f4ce8c7a.webp",
+      "thumbnail": "/apps/io.github.mrpiracy94.jellyfin/assets/jellyfin.webp",
       "compose_url": "/apps/io.github.mrpiracy94.jellyfin/docker-compose.yml",
       "meta_url": "/apps/io.github.mrpiracy94.jellyfin/meta.json",
       "content_hash": "7832b731",
       "version": "1.0.2",
-      "icon_source": "/apps/io.github.mrpiracy94.jellyfin/assets/icon.png",
-      "thumbnail_source": "/apps/io.github.mrpiracy94.jellyfin/assets/jellyfin.webp"
+      "icon_source": "/apps/io.github.mrpiracy94.jellyfin/assets/icon.png"
     },
     {
       "id": "io.github.mrpiracy94.joplin",
@@ -4955,13 +4954,12 @@
         "arm64"
       ],
       "icon": "./assets/catalog-icons/bbd4e68874c69bd13a0f29.png",
-      "thumbnail": "./assets/catalog-icons/807f9fbfd6e73e1e10f275.webp",
+      "thumbnail": "/apps/io.github.mrpiracy94.tailscale/assets/tailscale.webp",
       "compose_url": "/apps/io.github.mrpiracy94.tailscale/docker-compose.yml",
       "meta_url": "/apps/io.github.mrpiracy94.tailscale/meta.json",
       "content_hash": "3de8f095",
       "version": "1.0.1",
-      "icon_source": "/apps/io.github.mrpiracy94.tailscale/assets/icon.png",
-      "thumbnail_source": "/apps/io.github.mrpiracy94.tailscale/assets/tailscale.webp"
+      "icon_source": "/apps/io.github.mrpiracy94.tailscale/assets/icon.png"
     },
     {
       "id": "io.github.mrpiracy94.tautulli",
