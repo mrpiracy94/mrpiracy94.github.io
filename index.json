@@ -2603,13 +2603,12 @@
         "arm64"
       ],
       "icon": "./assets/catalog-icons/d49247958026b90682fe79.png",
-      "thumbnail": "./assets/catalog-icons/2598a8cb6d676a7884c856.webp",
+      "thumbnail": "/apps/io.github.mrpiracy94.luanti/assets/icon.webp",
       "compose_url": "/apps/io.github.mrpiracy94.luanti/docker-compose.yml",
       "meta_url": "/apps/io.github.mrpiracy94.luanti/meta.json",
       "content_hash": "cb08e288",
       "version": "1.0.1",
-      "icon_source": "/apps/io.github.mrpiracy94.luanti/assets/icon.png",
-      "thumbnail_source": "/apps/io.github.mrpiracy94.luanti/assets/icon.webp"
+      "icon_source": "/apps/io.github.mrpiracy94.luanti/assets/icon.png"
     },
     {
       "id": "io.github.mrpiracy94.lychee",
