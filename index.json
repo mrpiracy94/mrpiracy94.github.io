@@ -1251,12 +1251,14 @@
         "amd64",
         "arm64"
       ],
-      "icon": "/apps/io.github.mrpiracy94.faster-whisper/assets/icon.svg",
-      "thumbnail": "/apps/io.github.mrpiracy94.faster-whisper/assets/icon.svg",
+      "icon": "./assets/catalog-icons/818da9ac99cbaae2f6aad6.svg",
+      "thumbnail": "./assets/catalog-icons/818da9ac99cbaae2f6aad6.svg",
       "compose_url": "/apps/io.github.mrpiracy94.faster-whisper/docker-compose.yml",
       "meta_url": "/apps/io.github.mrpiracy94.faster-whisper/meta.json",
       "content_hash": "66d3bf81",
-      "version": "1.0.1"
+      "version": "1.0.1",
+      "icon_source": "/apps/io.github.mrpiracy94.faster-whisper/assets/icon.svg",
+      "thumbnail_source": "/apps/io.github.mrpiracy94.faster-whisper/assets/icon.svg"
     },
     {
       "id": "io.github.mrpiracy94.ferdium",
