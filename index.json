@@ -1251,14 +1251,12 @@
         "amd64",
         "arm64"
       ],
-      "icon": "./assets/catalog-icons/818da9ac99cbaae2f6aad6.svg",
-      "thumbnail": "./assets/catalog-icons/818da9ac99cbaae2f6aad6.svg",
+      "icon": "/apps/io.github.mrpiracy94.faster-whisper/assets/icon.svg",
+      "thumbnail": "/apps/io.github.mrpiracy94.faster-whisper/assets/icon.svg",
       "compose_url": "/apps/io.github.mrpiracy94.faster-whisper/docker-compose.yml",
       "meta_url": "/apps/io.github.mrpiracy94.faster-whisper/meta.json",
       "content_hash": "66d3bf81",
-      "version": "1.0.1",
-      "icon_source": "/apps/io.github.mrpiracy94.faster-whisper/assets/icon.svg",
-      "thumbnail_source": "/apps/io.github.mrpiracy94.faster-whisper/assets/icon.svg"
+      "version": "1.0.1"
     },
     {
       "id": "io.github.mrpiracy94.ferdium",
@@ -2603,12 +2601,13 @@
         "arm64"
       ],
       "icon": "./assets/catalog-icons/d49247958026b90682fe79.png",
-      "thumbnail": "/apps/io.github.mrpiracy94.luanti/assets/icon.webp",
+      "thumbnail": "./assets/catalog-icons/2598a8cb6d676a7884c856.webp",
       "compose_url": "/apps/io.github.mrpiracy94.luanti/docker-compose.yml",
       "meta_url": "/apps/io.github.mrpiracy94.luanti/meta.json",
       "content_hash": "cb08e288",
       "version": "1.0.1",
-      "icon_source": "/apps/io.github.mrpiracy94.luanti/assets/icon.png"
+      "icon_source": "/apps/io.github.mrpiracy94.luanti/assets/icon.png",
+      "thumbnail_source": "/apps/io.github.mrpiracy94.luanti/assets/icon.webp"
     },
     {
       "id": "io.github.mrpiracy94.lychee",
