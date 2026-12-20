@@ -2031,12 +2031,13 @@
         "amd64"
       ],
       "icon": "./assets/catalog-icons/24e98ffa53444b0cb46de9.png",
-      "thumbnail": "/apps/io.github.mrpiracy94.intellij-idea/assets/intellij.webp",
+      "thumbnail": "./assets/catalog-icons/f3cfed689097b1c195b567.webp",
       "compose_url": "/apps/io.github.mrpiracy94.intellij-idea/docker-compose.yml",
       "meta_url": "/apps/io.github.mrpiracy94.intellij-idea/meta.json",
       "content_hash": "809282b7",
       "version": "1.0.2",
-      "icon_source": "/apps/io.github.mrpiracy94.intellij-idea/assets/icon.png"
+      "icon_source": "/apps/io.github.mrpiracy94.intellij-idea/assets/icon.png",
+      "thumbnail_source": "/apps/io.github.mrpiracy94.intellij-idea/assets/intellij.webp"
     },
     {
       "id": "io.github.mrpiracy94.it-tools",
@@ -4291,12 +4292,13 @@
         "amd64",
         "arm64"
       ],
-      "icon": "/apps/io.github.mrpiracy94.resilio-sync/assets/icon.png",
+      "icon": "./assets/catalog-icons/0aac33d6aaafad4dad8071.png",
       "thumbnail": "./assets/catalog-icons/c907a19cfd26d8b3e97a77.webp",
       "compose_url": "/apps/io.github.mrpiracy94.resilio-sync/docker-compose.yml",
       "meta_url": "/apps/io.github.mrpiracy94.resilio-sync/meta.json",
       "content_hash": "32a2e0d6",
       "version": "1.0.2",
+      "icon_source": "/apps/io.github.mrpiracy94.resilio-sync/assets/icon.png",
       "thumbnail_source": "/apps/io.github.mrpiracy94.resilio-sync/assets/resilio-sync.webp"
     },
     {
