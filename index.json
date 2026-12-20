@@ -5574,13 +5574,12 @@
         "arm64"
       ],
       "icon": "./assets/catalog-icons/d2b5585f895de4823f05c6.png",
-      "thumbnail": "./assets/catalog-icons/2b98f5b781b3e37aad617d.webp",
+      "thumbnail": "/apps/io.github.mrpiracy94.wireguard/assets/wireguard.webp",
       "compose_url": "/apps/io.github.mrpiracy94.wireguard/docker-compose.yml",
       "meta_url": "/apps/io.github.mrpiracy94.wireguard/meta.json",
       "content_hash": "fc9cfd4e",
       "version": "1.0.1",
-      "icon_source": "/apps/io.github.mrpiracy94.wireguard/assets/icon.png",
-      "thumbnail_source": "/apps/io.github.mrpiracy94.wireguard/assets/wireguard.webp"
+      "icon_source": "/apps/io.github.mrpiracy94.wireguard/assets/icon.png"
     },
     {
       "id": "io.github.mrpiracy94.wireshark",
