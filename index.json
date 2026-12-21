@@ -156,12 +156,13 @@
       "architectures": [
         "amd64"
       ],
-      "icon": "/apps/io.github.mrpiracy94.audacity/assets/icon.png",
+      "icon": "./assets/catalog-icons/071f954efbef1d58d07363.png",
       "thumbnail": "./assets/catalog-icons/cbf7e9be080d73a36d4480.webp",
       "compose_url": "/apps/io.github.mrpiracy94.audacity/docker-compose.yml",
       "meta_url": "/apps/io.github.mrpiracy94.audacity/meta.json",
       "content_hash": "1aa69842",
       "version": "1.0.1",
+      "icon_source": "/apps/io.github.mrpiracy94.audacity/assets/icon.png",
       "thumbnail_source": "/apps/io.github.mrpiracy94.audacity/assets/audacity.webp"
     },
     {
