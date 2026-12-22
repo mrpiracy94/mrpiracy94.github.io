@@ -3903,13 +3903,12 @@
         "amd64"
       ],
       "icon": "./assets/catalog-icons/9350d8a4d8569ebb6eeceb.png",
-      "thumbnail": "./assets/catalog-icons/4b9641fd70f84cca7005b0.webp",
+      "thumbnail": "/apps/io.github.mrpiracy94.ppsspp/assets/ppsspp-logo.webp",
       "compose_url": "/apps/io.github.mrpiracy94.ppsspp/docker-compose.yml",
       "meta_url": "/apps/io.github.mrpiracy94.ppsspp/meta.json",
       "content_hash": "71a1a7c2",
       "version": "1.0.1",
-      "icon_source": "/apps/io.github.mrpiracy94.ppsspp/assets/icon.png",
-      "thumbnail_source": "/apps/io.github.mrpiracy94.ppsspp/assets/ppsspp-logo.webp"
+      "icon_source": "/apps/io.github.mrpiracy94.ppsspp/assets/icon.png"
     },
     {
       "id": "io.github.mrpiracy94.projectsend",
