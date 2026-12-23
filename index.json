@@ -3607,12 +3607,13 @@
         "arm64"
       ],
       "icon": "./assets/catalog-icons/542c2bd80d1843050bcb3b.png",
-      "thumbnail": "/apps/io.github.mrpiracy94.oscam/assets/oscam.webp",
+      "thumbnail": "./assets/catalog-icons/2eff518e5646da5a4820fb.webp",
       "compose_url": "/apps/io.github.mrpiracy94.oscam/docker-compose.yml",
       "meta_url": "/apps/io.github.mrpiracy94.oscam/meta.json",
       "content_hash": "662ed4c1",
       "version": "1.0.2",
-      "icon_source": "/apps/io.github.mrpiracy94.oscam/assets/icon.png"
+      "icon_source": "/apps/io.github.mrpiracy94.oscam/assets/icon.png",
+      "thumbnail_source": "/apps/io.github.mrpiracy94.oscam/assets/oscam.webp"
     },
     {
       "id": "io.github.mrpiracy94.pairdrop",
